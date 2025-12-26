@@ -1,0 +1,11 @@
+# RSL Helper Data (Sensitive)
+*.db
+*.ini
+
+# Logs and Python artifacts
+*.log
+__pycache__/
+.env
+
+# Temp directories
+temp/
